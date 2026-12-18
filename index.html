@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Security Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2 class="logo">AI<span>SECURE</span></h2>
+
+        <p class="menu-title">MAIN MENU</p>
+
+        <a href="#dashboard" class="active">🏠 Dashboard</a>
+        <a href="#scanner">🔍 Security Scanner</a>
+        <a href="#risks">⚠ Risk Assessment</a>
+        <a href="#history">📋 Scan History</a>
+
+        <div class="sidebar-bottom">
+            <button onclick="logout()" class="logout-btn">
+                Logout
+            </button>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <h2>AI Security Dashboard</h2>
+                <p>AI Application Security & Governance Framework</p>
+            </div>
+
+            <div class="admin">
+                🟢 Admin
+            </div>
+
+        </header>
+
+
+        <!-- Dashboard -->
+
+        <section id="dashboard">
+
+            <h2>Overview</h2>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <h3>Total Scans</h3>
+                    <h1 id="totalScans">0</h1>
+                    <p>Security checks performed</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>High Risks</h3>
+                    <h1 id="highRisks">0</h1>
+                    <p>Critical security findings</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Medium Risks</h3>
+                    <h1 id="mediumRisks">0</h1>
+                    <p>Potential security issues</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Low Risks</h3>
+                    <h1 id="lowRisks">0</h1>
+                    <p>Minor security findings</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Security Scanner -->
+
+        <section id="scanner" class="scanner-section">
+
+            <h2>AI Security Scanner</h2>
+
+            <p class="description">
+                Analyze AI prompts for security risks,
+                prompt injection and sensitive data exposure.
+            </p>
+
+            <label>Enter AI Prompt / Application Input</label>
+
+            <textarea id="promptInput"
+                placeholder="Enter text to analyze for security risks..."></textarea>
+
+            <button class="scan-btn" onclick="scanSecurity()">
+                🔍 Scan for Security Risks
+            </button>
+
+            <div id="scanResult" class="result-box">
+
+                <h3>Scan Results</h3>
+
+                <p>Enter a prompt and click Scan to begin.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Risk Assessment -->
+
+        <section id="risks" class="risk-section">
+
+            <h2>Security Risk Assessment</h2>
+
+            <div class="risk-grid">
+
+                <div class="risk-card">
+                    <h3>Prompt Injection</h3>
+                    <p>Detects attempts to override AI instructions.</p>
+                    <span>AI Security</span>
+                </div>
+
+                <div class="risk-card">
+                    <h3>Data Exposure</h3>
+                    <p>Checks for passwords, emails and sensitive information.</p>
+                    <span>Data Protection</span>
+                </div>
+
+                <div class="risk-card">
+                    <h3>Malicious Input</h3>
+                    <p>Identifies suspicious or unsafe input patterns.</p>
+                    <span>Input Validation</span>
+                </div>
+
+                <div class="risk-card">
+                    <h3>Security Governance</h3>
+                    <p>Promotes responsible AI application usage.</p>
+                    <span>AI Governance</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- History -->
+
+        <section id="history" class="history-section">
+
+            <h2>Scan History</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Scan ID</th>
+                        <th>Input</th>
+                        <th>Risk Level</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="historyTable">
+
+                    <tr>
+                        <td colspan="4">No scans performed yet.</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <footer>
+            AI Application Security Framework | Project 5
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
